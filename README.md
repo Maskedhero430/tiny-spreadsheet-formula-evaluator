@@ -41,3 +41,12 @@ Also packaged as an agent skill — see `SKILL.md`.
 ## License
 
 MIT — see `LICENSE`.
+
+## Use it with your AI agent
+
+This evaluator is also packaged as a ready-to-install agent skill on Agensi:
+[Excel Formula Evaluator on Agensi](https://www.agensi.io/skills/tiny-spreadsheet-formula-evaluator)
+— check what a spreadsheet formula returns without opening Excel, calculated
+exactly instead of guessed by your AI agent.
+
+More skills by the same creator: https://www.agensi.io/creators/peter-chen
